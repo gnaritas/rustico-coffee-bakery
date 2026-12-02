@@ -1,0 +1,116 @@
+[
+ {
+  "shot": "404_desktop",
+  "model": "google/gemini-3-flash-preview",
+  "verdict": "CLEAN",
+  "raw": "VERDICT: CLEAN"
+ },
+ {
+  "shot": "404_mobile",
+  "model": "google/gemini-3-flash-preview",
+  "verdict": "UNPARSED",
+  "raw": "The provided screenshot has been evaluated for visual and layout defects according to the specified criteria. No misaligned columns, overflowing text, overlapping elements, or other layout errors were found. The wrapped navigation in the header and the left-aligned footer links are noted as intentional behaviors for this design"
+ },
+ {
+  "shot": "bakery-tacoma_desktop",
+  "model": "google/gemini-3-flash-preview",
+  "verdict": "UNPARSED",
+  "raw": "Based on the provided screenshot and the criteria for non-defects:\n\n*   The layout follows a consistent grid; margins and alignments are intentional.\n*   Text and buttons are properly contained without overlap or clipping.\n*   The header and footer are structurally sound"
+ },
+ {
+  "shot": "bakery-tacoma_mobile",
+  "model": "google/gemini-3-flash-preview",
+  "verdict": "CLEAN",
+  "raw": "The website layout and visual elements appear correctly as described in the design intent. Navigation wrapping, alignment, and decorative elements follow the specified mobile behavior.\n\nVERDICT: CLEAN"
+ },
+ {
+  "shot": "coffee-drinks-tacoma_desktop",
+  "model": "google/gemini-3-flash-preview",
+  "verdict": "CLEAN",
+  "raw": "VERDICT: CLEAN"
+ },
+ {
+  "shot": "coffee-drinks-tacoma_mobile",
+  "model": "google/gemini-3-flash-preview",
+  "verdict": "CLEAN",
+  "raw": "The image is a full-page mobile screenshot of a business website. Following the evaluation criteria:\n- **Header/Nav**: Single-column stacking and wrapped nav rows are marked as correct for mobile.\n- **Content**: The faint background decorations and dashed leader lines are intentional.\n- **Typography/Layout**: Consistent with the design intent (short accent rules, left-aligned footer, responsive wrapping).\n- **Functionality**: No visible clipping, overlapping, or broken elements.\n\nVERDICT: CLEAN"
+ },
+ {
+  "shot": "contact_desktop",
+  "model": "google/gemini-3-flash-preview",
+  "verdict": "MAP-BLANK",
+  "raw": "The page is well-constructed with a consistent layout, clear typography, and intentional design choices. The only notable visual anomaly is the Google Maps iframe, which displays white/blank tile areas instead of complete map imagery. Per the instructions, this is categorized as a known non-defect.\n\nVERDICT: MAP-BLANK"
+ },
+ {
+  "shot": "contact_mobile",
+  "model": "google/gemini-3-flash-preview",
+  "verdict": "CLEAN",
+  "raw": "Based on the visual analysis of the provided mobile screenshot, here is the evaluation:\n\n*   **Navigation & Header:** The wrapped navigation row and logo placement are consistent with the provided instructions for mobile behavior.\n*   **Content & Layout:** The headings featuring short accent rules are noted as intentional. The single-column stacking of sections and the \"The shop\" card are cleanly implemented.\n*   **Visual Assets:** The map is fully loaded with no blank tiles. The background decorations mentioned in the prompt are correctly rendered as subtle brand elements.\n*   **Form & Footer:** The contact form is well-aligned with consistent input styling. The footer's left-aligned link c"
+ },
+ {
+  "shot": "index_desktop",
+  "model": "google/gemini-3-flash-preview",
+  "verdict": "MAP-BLANK",
+  "raw": "VERDICT: MAP-BLANK"
+ },
+ {
+  "shot": "index_mobile",
+  "model": "google/gemini-3-flash-preview",
+  "verdict": "MAP-BLANK",
+  "raw": "VERDICT: MAP-BLANK"
+ },
+ {
+  "shot": "menu_desktop",
+  "model": "google/gemini-3-flash-preview",
+  "verdict": "CLEAN",
+  "raw": "VERDICT: CLEAN"
+ },
+ {
+  "shot": "menu_mobile",
+  "model": "google/gemini-3-flash-preview",
+  "verdict": "CLEAN",
+  "raw": "VERDICT: CLEAN"
+ },
+ {
+  "shot": "nonexistent-xyz_desktop",
+  "model": "google/gemini-3-flash-preview",
+  "verdict": "CLEAN",
+  "raw": "The provided image is a 404 error page for a business website. Based on the instructions and a review of the layout:\n- The header navigation and logo are properly aligned.\n- The hero section content (\"That page isn't here.\") is correctly spaced and buttons are functional in appearance.\n- The call-to-action section in the rust-colored band has centered text and consistently styled buttons.\n- The footer columns are aligned according to the design description (left-aligned columns), and the copyright information is correctly placed.\n- No text overflows, garbled characters, or overlapping elements are present.\n\nVERDICT: CLEAN"
+ },
+ {
+  "shot": "nonexistent-xyz_mobile",
+  "model": "google/gemini-3-flash-preview",
+  "verdict": "CLEAN",
+  "raw": "Based on the visual analysis of the provided mobile screenshot, the layout follows standard responsive design principles for a 390px width. The stacking of navigation items, the centering of content in the main sections, and the left-alignment of the footer all appear intentional and consistent with the site's design language. No text clipping, overlapping, or alignment errors are present.\n\nVERDICT: CLEAN"
+ },
+ {
+  "shot": "privacy_desktop",
+  "model": "google/gemini-3-flash-preview",
+  "verdict": "CLEAN",
+  "raw": "VERDICT: CLEAN"
+ },
+ {
+  "shot": "privacy_mobile",
+  "model": "google/gemini-3-flash-preview",
+  "verdict": "CLEAN",
+  "raw": "The image provided is a full-page mobile screenshot of a privacy policy page for R\u00fastico Coffee & Bakery. After a thorough review of the layout, typography, and alignment against the specified criteria:\n\n*   The navigation elements are properly wrapped for a mobile view.\n*   The header and footer follow the described design patterns (left-aligned footer links, intentional accent rules).\n*   There is no text clipping, overlapping, or overflowing across the various sections.\n*   The content is clearly legible with consistent padding and spacing.\n*   The visual elements, including the logo and buttons, appear correctly rendered.\n\nVERDICT: CLEAN"
+ },
+ {
+  "shot": "thanks_desktop",
+  "model": "google/gemini-3-flash-preview",
+  "verdict": "CLEAN",
+  "raw": "VERDICT: CLEAN"
+ },
+ {
+  "shot": "thanks_mobile",
+  "model": "google/gemini-3-flash-preview",
+  "verdict": "CLEAN",
+  "raw": "The provided mobile screenshot shows a confirmation page (\"Thanks \u2014 your message is on its way...\") for a business website.\n\nI have evaluated the image based on your criteria:\n- **Navigation/Header**: The logo, title, and wrapped navigation menu are correct for a mobile view.\n- **Content Area**: Text is properly aligned, within margins, and legible. The buttons are well-spaced and functional in appearance.\n- **Middle Section**: The call-to-action block with the brown gradient background has correctly centered text and aligned buttons.\n- **Footer**: The contact information, site links, and social media links are properly stacked for mobile and left-aligned as per the design intent. No overlap"
+ },
+ {
+  "shot": "og",
+  "model": "google/gemini-3-flash-preview",
+  "verdict": "DEFECTS",
+  "raw": "VERDICT: DEFECTS\n* Broken or unfinished vector paths (visible white lines) in the main circular illustration."
+ }
+]

@@ -75,7 +75,6 @@ for ring, rad in enumerate([96, 74, 52, 30, 14]):
         pts.append((roll_cx + rr * math.cos(a), roll_cy + rr * math.sin(a)))
     d.line(pts, fill=(132, 68, 28), width=6, joint="curve")
 # icing band across the top
-d.pieslice([roll_cx - roll_r - 4, roll_cy - roll_r - 4, roll_cx + roll_r + 4, roll_cy + roll_r + 4], start=200, end=340, fill=None)
 d.chord([roll_cx - 112, roll_cy - 130, roll_cx + 112, roll_cy - 12], start=140, end=40, fill=CREAM, outline=(190, 170, 120))
 d.arc([roll_cx - 96, roll_cy - 120, roll_cx + 96, roll_cy - 20], start=150, end=30, fill=TERRA_LIT, width=6)
 if roll_cx + roll_r > W - 16: fails.append("roll clipped right")
