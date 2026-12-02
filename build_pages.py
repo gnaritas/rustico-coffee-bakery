@@ -23,7 +23,7 @@ BUILT = "<!-- BUILT-2026-12-02 -->"
 NOIDX = '<meta name="robots" content="noindex, nofollow">'
 
 def canonical(path):
-    return ORIGIN + ("" if path == "/" else path)
+    return ORIGIN + ("/" if path == "/" else path)
 
 def ld(objs):
     out = []
@@ -815,7 +815,7 @@ print("wrote favicon.svg")
 paths = ["/", "/menu", "/coffee-drinks-tacoma", "/bakery-tacoma", "/contact", "/privacy", "/thanks"]
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 for p in paths:
-    loc = ORIGIN + ("" if p == "/" else p)
+    loc = ORIGIN + ("/" if p == "/" else p)
     sm.append(f"  <url><loc>{loc}</loc><lastmod>2026-12-02</lastmod></url>")
 sm.append("</urlset>")
 with open(os.path.join(PUB, "sitemap.xml"), "w") as f:
