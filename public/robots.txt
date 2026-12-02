@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /open
+Disallow: /pixel.gif
+Sitemap: https://rustico-coffee-bakery-demo.up.railway.app/sitemap.xml
