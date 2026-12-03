@@ -1,0 +1,55 @@
+{
+ "slug": "rustico-coffee-bakery",
+ "biz": "R\u00fastico Coffee & Bakery",
+ "matched_name": "Corina Bakery",
+ "matched_addr": "\"0x549055a771ca564d:0x2e0a21ff59f3fe5b\", \"Corina Bakery\", null, [\"Bakery\", \"Breakfast restaurant\", \"Cookie shop\", \"Dessert shop\"], \"New Tacoma\", null, null, null, \"Corina Bakery, 602 Fawcett Ave, Tacoma, WA 98402\", null, null, null, null, null, null, [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, [[[1], \"Favorites\", null, 1, null, null, null, null, null, null, null, \"2ahUKEwjXy4j4lbiYAxWwiSsGHadrHr4QwaQDKAB6BAgFEEY\"], [[2], \"Want to go\", null, 1, null, null, null, null, null, null, null, \"2ahUKEwjXy4j4lbiYAxWwiSsGHadrHr4QwaQDKAF6BAgFEEc\"], [[7], \"Travel plans\", null, 1, null, null, null, null, null, null, null, \"2ahUKEwjXy4j4lbiYA",
+ "fid": "0x549055a771ca564d:0x2e0a21ff59f3fe5b",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-03T13:23:34-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "bytes": 263423,
+   "w": 900,
+   "h": 675,
+   "sha256": "dcd92c15d51f2263"
+  },
+  {
+   "file": "photo-2.jpg",
+   "bytes": 188737,
+   "w": 900,
+   "h": 675,
+   "sha256": "614297a88b68e9d2"
+  },
+  {
+   "file": "photo-3.jpg",
+   "bytes": 174482,
+   "w": 900,
+   "h": 675,
+   "sha256": "7e007ef869df1db7"
+  },
+  {
+   "file": "photo-4.jpg",
+   "bytes": 70258,
+   "w": 900,
+   "h": 675,
+   "sha256": "65120ff8a7f5246a"
+  },
+  {
+   "file": "photo-5.jpg",
+   "bytes": 202346,
+   "w": 900,
+   "h": 675,
+   "sha256": "6b8a946854d93800"
+  },
+  {
+   "file": "photo-6.jpg",
+   "bytes": 220700,
+   "w": 900,
+   "h": 675,
+   "sha256": "5bc8fcc63d100469"
+  }
+ ],
+ "photos_available_on_listing": 10
+}
